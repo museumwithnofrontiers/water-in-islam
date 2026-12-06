@@ -17,7 +17,7 @@
     "@museumwnf/viewer-core": "^2.33.0",
     "@museumwnf/viewer-i18n": "^7.0.0",
     "@museumwnf/viewer-layout": "^3.95.0",
-    "@museumwnf/water-in-islam-data": "^1.0.46",
+    "@museumwnf/water-in-islam-data": "^1.0.47",
     "vue": "^3.5.46",
     "vue-router": "^5.5.3"
   },
