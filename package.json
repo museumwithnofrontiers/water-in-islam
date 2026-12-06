@@ -14,7 +14,7 @@
     "namespace": "waterInIslam"
   },
   "dependencies": {
-    "@museumwnf/viewer-core": "^2.36.0",
+    "@museumwnf/viewer-core": "^2.37.0",
     "@museumwnf/viewer-i18n": "^7.1.0",
     "@museumwnf/viewer-layout": "^3.99.0",
     "@museumwnf/water-in-islam-data": "^1.0.48",
