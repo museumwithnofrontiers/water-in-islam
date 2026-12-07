@@ -41,6 +41,14 @@ export default exhibitionConfig({
   // This website's own chrome files, above.
   chrome,
 
+  // This exhibition's own banner and home pictures (files under
+  // theme/assets/chrome/) and its welcome notice (the locale entry below).
+  // Without an `item`, the package's cover item captions a picture
+  // (inventory-app pass 12, E2b/E3).
+  banner: { image: 'chrome/thematic_gallery/thg_galleries/56/banner.jpg' },
+  home: { image: 'chrome/thematic_gallery/thg_galleries/56/home_image.jpg', item: '7ac3ea27-a8cb-553d-b1c3-19067190a3c3' },
+  popup: { body: 'waterInIslam.popup.body' },
+
   // The sponsors' logos, this website's own (inventory-app#2463): each file
   // under theme/assets/chrome/, its caption in locales/, its link, banner
   // slot (category 0 is the header) and order, as legacy's exhibition_logo
