@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@museumwnf/viewer-core": "^3.1.0",
-    "@museumwnf/viewer-i18n": "^7.2.0",
+    "@museumwnf/viewer-i18n": "^7.2.1",
     "@museumwnf/viewer-layout": "^3.103.0",
     "@museumwnf/water-in-islam-data": "^1.0.51",
     "vue": "^3.5.46",
